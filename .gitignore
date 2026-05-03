@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Data and Papers (DO NOT PUSH TO GITHUB)
+*papers*/
+papers_json/
+papers_json_done/
+Done/
+old_papers/
+
+*.pdf
+*.json
+temp.json
+
+# Exclude GitHub CLI portable download
+gh_portable/
+gh.zip
